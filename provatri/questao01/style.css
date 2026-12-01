@@ -1,0 +1,9 @@
+.cabeçalho, rodape {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+}
+
+.main {
+    padding: 20px;
+}
